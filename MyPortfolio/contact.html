@@ -1,0 +1,956 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Balqis Qaisara">
+
+<title>Contact | Balqis Qaisara</title>
+
+<!-- GOOGLE FONTS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- ICONS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* STEEL BLUE THEME */
+
+:root {
+    --dark: #263849;
+    --primary: #466780;
+    --accent: #7396AC;
+    --light: #C7D9E5;
+    --background: #F7FAFC;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--dark);
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.8;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Montserrat', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+header {
+    background: var(--white);
+    border-bottom: 1px solid var(--light);
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 26px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--dark);
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent);
+}
+
+/* HERO */
+
+.page-hero {
+    padding: 105px 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #F7FAFC, #DFEAF2);
+}
+
+.eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.page-hero h1 {
+    font-size: clamp(43px, 6vw, 72px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.page-hero h1 span {
+    color: var(--accent);
+}
+
+.hero-description {
+    color: var(--primary);
+    max-width: 650px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* CONTACT SECTION */
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 90px 25px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-tag {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: var(--primary);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background: white;
+    border: 1px solid var(--light);
+    border-radius: 16px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 8px 28px rgba(38,56,73,0.05);
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(38,56,73,0.10);
+}
+
+.contact-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.gmail {
+    color: #EA4335;
+}
+
+.phone {
+    color: var(--primary);
+}
+
+.contact-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: var(--primary);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.contact-link {
+    color: var(--dark);
+    font-weight: 700;
+    font-size: 15px;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.contact-link:hover {
+    color: var(--accent);
+}
+
+/* MESSAGE */
+
+.contact-message {
+    background: var(--dark);
+    border-radius: 16px;
+    text-align: center;
+    padding: 45px 30px;
+    margin-top: 45px;
+    color: white;
+}
+
+.contact-message h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.contact-message p {
+    color: #E1ECF3;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* BOTTOM BUTTONS */
+
+.bottom-section {
+    text-align: center;
+    background: #E8F0F5;
+    padding: 70px 20px;
+}
+
+.bottom-section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.bottom-section p {
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 26px;
+    border: 2px solid var(--dark);
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--dark);
+    color: white;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--dark);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .page-hero {
+        padding: 70px 20px;
+    }
+
+    .container {
+        padding: 60px 20px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* STANDARD LOGO SIZE */
+.navbar .logo {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 30px !important;
+    font-weight: 800 !important;
+    letter-spacing: normal !important;
+    line-height: 1.8 !important;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+</style>
+
+<link rel="stylesheet" href="contact.css"> 
+
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<header>
+<nav class="navbar">
+
+<a href="index.html" class="logo">
+BALQIS<span>.</span>
+</a>
+
+<div class="nav-links">
+
+<a href="index.html">Home</a>
+<a href="aboutme.html">About Me</a>
+<a href="experiences.html">Experiences</a>
+<a href="achievements.html">Achievements</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="contact.html" class="active">Contact</a>
+
+</div>
+
+</nav>
+</header>
+
+<main class="contact-upgrade">
+
+<!-- ======================================
+     HERO SECTION
+     ====================================== -->
+
+<section class="page-hero">
+
+    <p class="eyebrow">
+        LET'S CONNECT
+    </p>
+
+    <div class="contact-hero-icon">
+        <i class="fa-regular fa-envelope"></i>
+    </div>
+
+    <h1>
+        Let's Start a <br>
+        <span>Conversation.</span>
+    </h1>
+
+    <p class="hero-description">
+        Great opportunities begin with a simple hello.
+        Feel free to reach out for professional
+        opportunities, collaborations, or enquiries.
+    </p>
+
+    <div class="contact-status">
+
+        <span class="contact-status-dot"></span>
+
+        Open to learning and new opportunities
+
+    </div>
+
+</section>
+
+
+<!-- ======================================
+     SECTION 01 - CONTACT INFORMATION
+     ====================================== -->
+
+<section class="container contact-reveal">
+
+    <div class="section-heading">
+
+        <p class="section-tag">
+            01 / GET IN TOUCH
+        </p>
+
+        <h2>
+            Choose Your Way to Connect.
+        </h2>
+
+        <p>
+            You can reach me through email or phone.
+        </p>
+
+    </div>
+
+
+<!-- EXPANDING INTERACTIVE CONTACT CARDS -->
+
+<div class="contact-grid expanding-contact-grid">
+
+    <!-- ==================================
+         EMAIL CARD
+         ================================== -->
+
+    <div class="contact-card expanding-card email-card">
+
+        <div class="expanding-card-label">
+            01 / DIGITAL MAIL
+        </div>
+
+        <!-- ANIMATED EMAIL ICON -->
+
+        <div class="contact-art">
+
+            <div class="email-orbit"></div>
+
+            <span class="email-spark">✦</span>
+
+            <svg class="animated-email"
+                 viewBox="0 0 100 100"
+                 aria-hidden="true">
+
+                <!-- BACK ENVELOPE -->
+
+                <rect x="12" y="30"
+                      width="76" height="55"
+                      rx="8"
+                      fill="#7396AC"/>
+
+                <!-- ANIMATED LETTER -->
+
+                <g class="email-letter">
+
+                    <rect x="25" y="14"
+                          width="50" height="50"
+                          rx="5"
+                          fill="#F7FAFC"/>
+
+                    <path d="M35 27h30
+                             M35 36h22
+                             M35 45h26"
+                          stroke="#7396AC"
+                          stroke-width="3"
+                          stroke-linecap="round"/>
+
+                </g>
+
+                <!-- FRONT ENVELOPE -->
+
+                <path d="M12 39
+                         L50 66
+                         L88 39
+                         V77
+                         Q88 85 80 85
+                         H20
+                         Q12 85 12 77Z"
+                      fill="#C7D9E5"
+                      stroke="#7396AC"
+                      stroke-width="2"/>
+
+            </svg>
+
+        </div>
+
+        <h3>Email Me.</h3>
+
+        <p>
+            Professional enquiries, opportunities
+            and collaborations.
+        </p>
+
+        <a href="mailto:balqis06qaisara@gmail.com"
+           class="contact-link">
+
+            balqis06qaisara@gmail.com
+
+        </a>
+
+        <button type="button"
+                class="contact-copy">
+
+            <i class="fa-regular fa-copy"></i>
+            Copy Email
+
+        </button>
+
+        <a href="mailto:balqis06qaisara@gmail.com"
+           class="expanding-card-action">
+
+            <span>Send an Email</span>
+
+            <span class="contact-arrow">
+                ↗
+            </span>
+
+        </a>
+
+    </div>
+
+
+    <!-- ==================================
+         PHONE CARD
+         ================================== -->
+
+    <div class="contact-card expanding-card phone-card">
+
+        <div class="expanding-card-label">
+            02 / DIRECT LINE
+        </div>
+
+        <!-- ANIMATED PHONE ICON -->
+
+        <div class="contact-art">
+
+            <div class="phone-wave"></div>
+
+            <div class="phone-wave second-wave"></div>
+
+            <svg class="animated-phone"
+                 viewBox="0 0 100 100"
+                 aria-hidden="true">
+
+                <!-- PHONE HANDSET -->
+
+                <path d="M28 15
+                         L14 24
+                         C5 46 53 94 75 85
+                         L84 71
+                         L63 57
+                         L52 68
+                         C40 61 31 52 26 40
+                         L38 29Z"
+                      fill="#C7D9E5"/>
+
+                <!-- PHONE SIGNAL -->
+
+                <path class="phone-signal"
+                      d="M56 15 Q83 15 83 42
+                         M56 28 Q70 28 70 42"
+                      stroke="#91B5CA"
+                      fill="none"
+                      stroke-width="4"
+                      stroke-linecap="round"/>
+
+            </svg>
+
+        </div>
+
+        <h3>Call Me.</h3>
+
+        <p>
+            Let's connect through a meaningful
+            conversation.
+        </p>
+
+        <a href="tel:+601164184841"
+           class="contact-link">
+
+            011-6418 4841
+
+        </a>
+
+        <button type="button"
+                class="contact-copy">
+
+            <i class="fa-regular fa-copy"></i>
+            Copy Number
+
+        </button>
+
+        <a href="tel:+601164184841"
+           class="expanding-card-action">
+
+            <span>Make a Call</span>
+
+            <span class="contact-arrow">
+                ↗
+            </span>
+
+        </a>
+
+    </div>
+
+</div>
+
+    
+
+<!-- ======================================
+     SECTION 02 - CONTACT FORM
+     ====================================== -->
+
+<section class="contact-form-section">
+
+    <div class="contact-form-container contact-reveal">
+
+        <div class="contact-form-heading">
+
+            <p class="section-tag">
+                02 / DROP A MESSAGE
+            </p>
+
+            <h2>
+                Send Me a <span>Message.</span>
+            </h2>
+
+            <p>
+                Have something in mind?
+                I'd love to hear from you.
+            </p>
+
+        </div>
+
+
+        <form class="contact-form"
+              id="contactForm">
+
+
+            <!-- NAME AND EMAIL -->
+
+            <div class="contact-form-row">
+
+
+                <div class="contact-field">
+
+                    <label for="contactName">
+
+                        Your Name
+                        <span class="contact-required">*</span>
+
+                    </label>
+
+                    <input type="text"
+                           id="contactName"
+                           placeholder="Enter your name"
+                           autocomplete="name"
+                           maxlength="100"
+                           required>
+
+                </div>
+
+
+                <div class="contact-field">
+
+                    <label for="contactEmail">
+
+                        Email Address
+                        <span class="contact-required">*</span>
+
+                    </label>
+
+                    <input type="email"
+                           id="contactEmail"
+                           placeholder="Enter your email"
+                           autocomplete="email"
+                           required>
+
+                </div>
+
+            </div>
+
+
+            <!-- SUBJECT -->
+
+            <div class="contact-field">
+
+                <label for="contactSubject">
+
+                    Subject
+                    <span class="contact-required">*</span>
+
+                </label>
+
+                <select id="contactSubject" required>
+
+                    <option value="" disabled selected>
+                        Choose a subject
+                    </option>
+
+                    <option value="General Enquiry">
+                        General Enquiry
+                    </option>
+
+                    <option value="Internship Opportunity">
+                        Internship Opportunity
+                    </option>
+
+                    <option value="Career Opportunity">
+                        Career Opportunity
+                    </option>
+
+                    <option value="Project Collaboration">
+                        Project Collaboration
+                    </option>
+
+                    <option value="Academic Enquiry">
+                        Academic Enquiry
+                    </option>
+
+                    <option value="Portfolio &amp; Design Enquiry">
+                        Portfolio &amp; Design Enquiry
+                    </option>
+
+                    <option value="Website Feedback">
+                        Website Feedback
+                    </option>
+
+                    <option value="Just Saying Hello">
+                        Just Saying Hello
+                    </option>
+
+                    <option value="Others">
+                        Others
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- OTHER SUBJECT -->
+
+            <div class="contact-field contact-other-field"
+                 id="otherSubjectField"
+                 hidden>
+
+                <label for="otherSubject">
+
+                    Please Specify Your Subject
+                    <span class="contact-required">*</span>
+
+                </label>
+
+                <input type="text"
+                       id="otherSubject"
+                       placeholder="Enter your subject"
+                       maxlength="150"
+                       disabled>
+
+            </div>
+
+
+            <!-- MESSAGE -->
+
+            <div class="contact-field">
+
+                <label for="contactText">
+
+                    Your Message
+                    <span class="contact-required">*</span>
+
+                </label>
+
+                <textarea id="contactText"
+                          placeholder="Write your message here..."
+                          maxlength="1000"
+                          rows="6"
+                          required></textarea>
+
+                <div class="contact-counter"
+                     id="characterCount">
+
+                    0 / 1000
+
+                </div>
+
+            </div>
+
+
+            <!-- FORM BUTTONS -->
+
+            <div class="contact-form-buttons">
+
+                <button type="submit"
+                        class="contact-send">
+
+                    Send Message
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </button>
+
+                <button type="reset"
+                        class="contact-reset">
+
+                    <i class="fa-solid fa-rotate-left"></i>
+
+                    Reset Form
+
+                </button>
+
+            </div>
+
+
+            <!-- FORM FEEDBACK -->
+
+            <div class="contact-form-feedback"
+                 id="contactFeedback"
+                 role="status"
+                 hidden>
+            </div>
+
+
+            <p class="contact-form-note">
+
+                Your message will be prepared in your
+                email application. Please review and send
+                the email to complete your message.
+
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================
+     SECTION 03 - THANK YOU MESSAGE
+     ====================================== -->
+
+<section class="contact-thanks-wrapper contact-reveal">
+
+    <div class="contact-message">
+
+        <div class="contact-heart">
+
+            <i class="fa-regular fa-heart"></i>
+
+        </div>
+
+        <h2>
+            Thank You for Visiting!
+        </h2>
+
+        <p>
+            I appreciate your time and interest
+            in my personal website. I look forward
+            to opportunities to connect, collaborate,
+            and continue developing my knowledge
+            and skills.
+        </p>
+
+        <p style="margin-top: 20px; font-weight: 700;">
+
+            Let's keep learning, creating and inspiring.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================
+     BOTTOM NAVIGATION
+     ====================================== -->
+
+<section class="bottom-section">
+
+    <h2>
+        Keep Exploring.
+    </h2>
+
+    <p>
+        There's always more to discover.
+        Explore my creative projects or return
+        to the homepage.
+    </p>
+
+    <div class="buttons">
+
+        <a href="portfolio.html"
+           class="btn btn-outline">
+
+            ← Back to Portfolio
+
+        </a>
+
+        <a href="index.html"
+           class="btn btn-primary">
+
+            Back to Home →
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<p>
+&copy; 2026 Balqis Qaisara.
+All Rights Reserved.
+</p>
+</footer>
+
+<script src="clock.js"></script>
+<script src="sound.js"></script>
+<script src="theme.js"></script>
+<script src="date.js"></script>
+<script src="contact.js"></script>
+
+</body>
+</html>

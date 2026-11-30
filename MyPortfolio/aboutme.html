@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Balqis Qaisara">
+
+<title>About Me | Balqis Qaisara</title>
+
+<!-- GOOGLE FONTS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* STEEL BLUE THEME */
+:root {
+    --dark: #263849;
+    --primary: #466780;
+    --accent: #7396AC;
+    --light: #C7D9E5;
+    --background: #F7FAFC;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: var(--background);
+    color: var(--dark);
+    line-height: 1.8;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Montserrat', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+header {
+    background: white;
+    border-bottom: 1px solid var(--light);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 26px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: var(--dark);
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent);
+}
+
+/* ABOUT PAGE HERO */
+
+.about-hero {
+    padding: 95px 8%;
+    background: linear-gradient(
+        135deg, #F7FAFC, #E1ECF3
+    );
+}
+
+.hero-content {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.about-hero h1 {
+    font-size: clamp(45px, 6vw, 75px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.about-hero h1 span {
+    color: var(--accent);
+}
+
+.hero-description {
+    color: var(--primary);
+    font-size: 17px;
+    max-width: 600px;
+    margin-bottom: 28px;
+}
+
+.quote {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--primary);
+    border-left: 4px solid var(--accent);
+    padding-left: 18px;
+}
+
+.hero-photo {
+    width: 100%;
+    max-width: 370px;
+    height: 440px;
+    margin: auto;
+    background: var(--light);
+    border-radius: 190px 190px 15px 15px;
+    overflow: hidden;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+/* GENERAL SECTION */
+
+.section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 85px 30px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-tag {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-size: clamp(27px, 4vw, 38px);
+    margin: 8px 0;
+}
+
+.section-heading p {
+    color: var(--primary);
+}
+
+.section-line {
+    width: 65px;
+    height: 4px;
+    background: var(--accent);
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+/* INTRODUCTION */
+
+.intro-card {
+    background: white;
+    padding: 40px;
+    border: 1px solid var(--light);
+    border-radius: 16px;
+}
+
+.intro-card p {
+    color: var(--primary);
+    margin-bottom: 18px;
+}
+
+.intro-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* BIODATA */
+
+.biodata-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.biodata-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid var(--light);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.biodata-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(38,56,73,0.08);
+}
+
+.biodata-label {
+    display: block;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.biodata-value {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* EDUCATION */
+
+.education-card {
+    background: var(--dark);
+    color: white;
+    padding: 40px;
+    border-radius: 16px;
+}
+
+.education-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    color: #E1ECF3;
+    margin-bottom: 12px;
+}
+
+.education-card strong {
+    color: white;
+}
+
+.interest-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.interest-tag {
+    background: #E6EFF5;
+    color: var(--primary);
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* PERSONALITY AND SKILLS */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background: white;
+    border: 1px solid var(--light);
+    border-radius: 14px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(38,56,73,0.07);
+}
+
+.feature-card h3 {
+    color: var(--primary);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.feature-card p,
+.feature-card li {
+    color: var(--primary);
+    font-size: 14px;
+}
+
+.feature-card ul {
+    padding-left: 20px;
+}
+
+.feature-card li {
+    margin-bottom: 8px;
+}
+
+/* HOBBIES */
+
+.hobby-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid var(--light);
+}
+
+.hobby-card p {
+    color: var(--primary);
+    margin-bottom: 18px;
+}
+
+/* CAREER GOALS */
+
+.goals-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.goal-card {
+    background: var(--dark);
+    color: white;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.goal-card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.goal-card p {
+    color: #E1ECF3;
+}
+
+/* BUTTONS */
+
+.page-actions {
+    text-align: center;
+    background: #E6EFF5;
+    padding: 70px 20px;
+}
+
+.page-actions h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.page-actions p {
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    border: 2px solid var(--dark);
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--dark);
+    color: white;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--dark);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn-primary:hover {
+    background: var(--primary);
+}
+
+.btn-outline:hover {
+    background: var(--light);
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 28px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .quote {
+        text-align: left;
+    }
+
+    .biodata-grid,
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .about-hero {
+        padding: 55px 22px;
+    }
+
+    .hero-photo {
+        max-width: 290px;
+        height: 350px;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+
+    .biodata-grid,
+    .card-grid,
+    .goals-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-card,
+    .education-card,
+    .goal-card {
+        padding: 25px;
+    }
+}
+
+/* STANDARD LOGO SIZE */
+.navbar .logo {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 30px !important;
+    font-weight: 800 !important;
+    letter-spacing: normal !important;
+    line-height: 1.8 !important;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<header>
+<nav class="navbar">
+
+<a href="index.html" class="logo">
+BALQIS<span>.</span>
+</a>
+
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="aboutme.html" class="active">About Me</a>
+<a href="experiences.html">Experiences</a>
+<a href="achievements.html">Achievements</a>
+<a href="portfolio.html">Portfolio</a>
+<a href="contact.html">Contact</a>
+</div>
+
+</nav>
+</header>
+
+<main>
+
+<!-- ABOUT ME HERO -->
+
+<section class="about-hero">
+
+<div class="hero-content">
+
+<div>
+
+<p class="eyebrow">
+GET TO KNOW ME
+</p>
+
+<h1>
+About <span>Me.</span>
+</h1>
+
+<p class="hero-description">
+Hello! I'm Balqis Qaisara, a final-semester
+Diploma in Information Management student
+at Universiti Teknologi MARA (UiTM).
+I enjoy discovering new knowledge, exploring
+different academic fields, and developing
+my skills through practical experiences.
+</p>
+
+<p class="quote">
+"Wisdom begins in wonder."
+</p>
+
+</div>
+
+<div class="hero-photo">
+<img src="balqis.png"
+     alt="Portrait of Balqis Qaisara">
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PERSONAL INTRODUCTION -->
+
+<section class="section">
+
+<div class="section-heading">
+<p class="section-tag">01 / INTRODUCTION</p>
+<h2>Who Am I?</h2>
+<p>My story, beliefs, and approach to learning.</p>
+<div class="section-line"></div>
+</div>
+
+<div class="intro-card">
+
+<p>
+My name is Balqis Qaisara, and I am currently
+in my fifth and final semester of the Diploma
+in Information Management programme at
+Universiti Teknologi MARA (UiTM), Segamat Campus.
+</p>
+
+<p>
+I have a strong curiosity about different
+fields of knowledge, particularly the arts,
+medicine, engineering, music, aviation,
+and technology. I enjoy learning new things,
+whether they are related to my academic
+studies or simply subjects that interest me.
+</p>
+
+<p>
+I believe that, with the permission of
+Allah SWT, nothing is impossible.
+Although I sometimes become emotional
+when facing difficulties, I always try
+to recover, learn from the experience,
+and continue moving forward.
+</p>
+
+<p>
+My personal philosophy is to remain curious,
+keep improving my knowledge and character,
+and make meaningful use of what I learn.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- PERSONAL BIODATA -->
+
+<section class="section">
+
+<div class="section-heading">
+<p class="section-tag">02 / PERSONAL DETAILS</p>
+<h2>Personal Information</h2>
+<p>A brief overview of my personal background.</p>
+<div class="section-line"></div>
+</div>
+
+<div class="biodata-grid">
+
+<div class="biodata-card">
+<span class="biodata-label">Full Name</span>
+<p class="biodata-value">
+Balqis Qaisara Binti Hairul Fami
+</p>
+</div>
+
+<div class="biodata-card">
+<span class="biodata-label">Preferred Name</span>
+<p class="biodata-value">Balqis</p>
+</div>
+
+<div class="biodata-card">
+<span class="biodata-label">Age</span>
+<p class="biodata-value">20 Years Old</p>
+</div>
+
+<div class="biodata-card">
+<span class="biodata-label">Hometown</span>
+<p class="biodata-value">
+Johor Bahru, Johor
+</p>
+</div>
+
+<div class="biodata-card">
+<span class="biodata-label">Nationality</span>
+<p class="biodata-value">Malaysian</p>
+</div>
+
+<div class="biodata-card">
+<span class="biodata-label">Current Status</span>
+<p class="biodata-value">
+Final-Semester Diploma Student
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- EDUCATIONAL BACKGROUND -->
+
+<section class="section">
+
+<div class="section-heading">
+<p class="section-tag">03 / EDUCATION</p>
+<h2>Educational Background</h2>
+<p>My academic journey and interests.</p>
+<div class="section-line"></div>
+</div>
+
+<div class="education-card">
+
+<h3>
+Universiti Teknologi MARA (UiTM)
+</h3>
+
+<p>
+<strong>Campus:</strong>
+Segamat, Johor
+</p>
+
+<p>
+<strong>Programme:</strong>
+Diploma in Information Management
+</p>
+
+<p>
+<strong>Current Semester:</strong>
+Semester 5 (Final Semester)
+</p>
+
+<p>
+<strong>Academic Interests:</strong>
+Arts, Medicine, Engineering,
+Music, Aviation, and Technology.
+</p>
+
+</div>
+
+<div class="interest-tags">
+<span class="interest-tag">Arts & Design</span>
+<span class="interest-tag">Medicine & Anatomy</span>
+<span class="interest-tag">Engineering</span>
+<span class="interest-tag">Music</span>
+<span class="interest-tag">Aviation</span>
+<span class="interest-tag">Technology</span>
+</div>
+
+</section>
+
+
+<!-- PERSONAL STRENGTHS -->
+
+<section class="section">
+
+<div class="section-heading">
+<p class="section-tag">04 / PERSONALITY</p>
+<h2>Personality & Strengths</h2>
+<p>Qualities that shape my personal development.</p>
+<div class="section-line"></div>
+</div>
+
+<div class="card-grid">
+
+<div class="feature-card">
+<h3>Resilience</h3>
+<p>
+I try to overcome challenges, learn
+from difficult situations, and continue
+working towards my goals.
+</p>
+</div>
+
+<div class="feature-card">
+<h3>Curiosity</h3>
+<p>
+I enjoy discovering new subjects and
+exploring knowledge beyond my main
+field of study.
+</p>
+</div>
+
+<div class="feature-card">
+<h3>Adaptability</h3>
+<p>
+My academic and working experiences
+have helped me adjust to different
+tasks and environments.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS AND ABILITIES -->
+
+<section class="section">
+
+<div class="section-heading">
+<p class="section-tag">05 / SKILLS</p>
+<h2>Skills & Abilities</h2>
+<p>Skills developed through academic and practical experience.</p>
+<div class="section-line"></div>
+</div>
+
+<div class="card-grid">
+
+<div class="feature-card">
+<h3>Technical Skills</h3>
+<ul>
+<li>Basic HTML & CSS</li>
+<li>ICT Support</li>
+<li>Basic Network Management</li>
+<li>VLAN Configuration Exposure</li>
+<li>ICT Inventory Management</li>
+</ul>
+</div>
+
+<div class="feature-card">
+<h3>Software Proficiency</h3>
+<ul>
+<li>Microsoft Word</li>
+<li>Microsoft Excel</li>
+<li>Microsoft PowerPoint</li>
+<li>Canva</li>
+<li>Google Workspace</li>
+</ul>
+</div>
+
+<div class="feature-card">
+<h3>Communication Skills</h3>
+<ul>
+<li>Customer Service</li>
+<li>Telephone Etiquette</li>
+<li>Team Collaboration</li>
+<li>Workplace Communication</li>
+</ul>
+</div>
+
+<div class="feature-card">
+<h3>Creative Skills</h3>
+<ul>
+<li>Drawing</li>
+<li>Video Editing</li>
+<li>Digital Content Creation</li>
+<li>Presentation Design</li>
+</ul>
+</div>
+
+<div class="feature-card">
+<h3>Languages</h3>
+<ul>
+<li>Malay</li>
+<li>English</li>
+</ul>
+</div>
+
+<div class="feature-card">
+<h3>Professional Skills</h3>
+<ul>
+<li>Time Management</li>
+<li>Attention to Detail</li>
+<li>Problem-Solving</li>
+<li>Adaptability</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- INTERESTS AND HOBBIES -->
+
+<section class="section">
+
+<div class="section-heading">
+<p class="section-tag">06 / PERSONAL INTERESTS</p>
+<h2>Interests & Hobbies</h2>
+<p>What I enjoy doing in my free time.</p>
+<div class="section-line"></div>
+</div>
+
+<div class="hobby-card">
+
+<p>
+One of my favourite hobbies is drawing.
+I enjoy sketching whenever inspiration
+comes to mind, regardless of where I am.
+Drawing allows me to express my creativity
+and explore different ideas.
+</p>
+
+<p>
+Besides drawing, I enjoy learning new
+things from a wide range of subjects.
+I believe that knowledge can be gained
+from everyday experiences, online
+resources, and personal exploration.
+</p>
+
+<div class="interest-tags">
+<span class="interest-tag">Drawing</span>
+<span class="interest-tag">Creative Exploration</span>
+<span class="interest-tag">Self-Learning</span>
+<span class="interest-tag">Academic Discovery</span>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CAREER GOALS -->
+
+<section class="section">
+
+<div class="section-heading">
+<p class="section-tag">07 / FUTURE PLANS</p>
+<h2>Career Goals & Aspirations</h2>
+<p>My future ambitions and personal values.</p>
+<div class="section-line"></div>
+</div>
+
+<div class="goals-grid">
+
+<div class="goal-card">
+<h3>Career Interests</h3>
+<p>
+I am interested in machine learning,
+anatomy, technology, art, and design.
+I hope to explore opportunities that
+allow me to combine creativity,
+scientific knowledge, and innovation.
+</p>
+</div>
+
+<div class="goal-card">
+<h3>Future Study Goals</h3>
+<p>
+I am interested in pursuing further
+studies in medicine or engineering,
+while continuing to explore other
+fields that match my interests.
+</p>
+</div>
+
+<div class="goal-card">
+<h3>Professional Aspirations</h3>
+<p>
+I aspire to become an expert in my
+chosen field, achieve financial
+stability, and contribute positively
+through the knowledge and skills
+I develop.
+</p>
+</div>
+
+<div class="goal-card">
+<h3>Personal Values</h3>
+<p>
+I aim to continuously increase my
+knowledge, improve my character
+and manners, apply what I learn
+in daily life, and remain committed
+to my religious principles.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PAGE NAVIGATION BUTTONS -->
+
+<section class="page-actions">
+
+<h2>Discover More About My Journey</h2>
+
+<p>
+Explore my working experiences,
+industrial training, and academic achievements.
+</p>
+
+<div class="buttons">
+
+<a href="homepage.html"
+   class="btn btn-outline">
+Back to Home
+</a>
+
+<a href="experiences.html"
+   class="btn btn-primary">
+My Experiences
+</a>
+
+<a href="achievements.html"
+   class="btn btn-outline">
+My Achievements
+</a>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<p>
+&copy; 2026 Balqis Qaisara.
+All Rights Reserved.
+</p>
+</footer>
+
+<script src="clock.js"></script>
+<script src="sound.js"></script>
+<script src="theme.js"></script>
+<script src="date.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Balqis Qaisara">
+
+    <title>Homepage | Balqis Qaisara</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        /* COLOUR THEME */
+
+        :root {
+            --dark-blue: #263849;
+            --medium-blue: #466780;
+            --steel-blue: #7396AC;
+            --light-blue: #C7D9E5;
+            --background: #F7FAFC;
+            --white: #FFFFFF;
+        }
+
+        /* GENERAL */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background: var(--background);
+            color: var(--dark-blue);
+            line-height: 1.7;
+        }
+
+        h1, h2, h3, .logo {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* NAVIGATION BAR */
+
+        header {
+            background: var(--white);
+            border-bottom: 1px solid var(--light-blue);
+        }
+
+        .navbar {
+            max-width: 1250px;
+            margin: auto;
+            padding: 26px 35px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: var(--dark-blue);
+        }
+
+        .logo span {
+            color: var(--steel-blue);
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--dark-blue);
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--steel-blue);
+        }
+
+        /* MAIN HOMEPAGE */
+
+        .hero {
+            max-width: 1250px;
+            margin: auto;
+            padding: 85px 35px 110px;
+
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 65px;
+
+            min-height: 720px;
+        }
+
+        /* LEFT CONTENT */
+
+        .hero-label {
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 4px;
+            color: var(--medium-blue);
+            margin-bottom: 28px;
+        }
+
+        .hero-text h1 {
+            font-size: clamp(48px, 5.5vw, 82px);
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -2px;
+            margin-bottom: 30px;
+        }
+
+        .hero-text h1 span {
+            color: var(--steel-blue);
+        }
+
+        .hero-description {
+            font-size: 18px;
+            color: var(--medium-blue);
+            max-width: 550px;
+            margin-bottom: 40px;
+            line-height: 1.9;
+        }
+
+        /* BUTTONS */
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 25px;
+            border-radius: 7px;
+
+            font-size: 14px;
+            font-weight: 700;
+            text-align: center;
+
+            border: 2px solid var(--dark-blue);
+            transition: 0.3s ease;
+        }
+
+        .btn-primary {
+            background: var(--dark-blue);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--medium-blue);
+            border-color: var(--medium-blue);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--dark-blue);
+        }
+
+        .btn-outline:hover {
+            background: var(--light-blue);
+            transform: translateY(-3px);
+        }
+
+        /* ORIGINAL PROFILE PHOTO */
+
+        .hero-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .photo-frame {
+            width: 100%;
+            max-width: 480px;
+            height: 570px;
+
+            background: var(--light-blue);
+            border-radius: 240px 240px 18px 18px;
+            overflow: hidden;
+
+            box-shadow: 18px 18px 0 var(--light-blue);
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+
+        .photo-decoration {
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+
+            background: var(--white);
+            border: 1px solid var(--light-blue);
+            padding: 15px 23px;
+            border-radius: 10px;
+
+            box-shadow: 0 10px 25px rgba(38,56,73,0.08);
+        }
+
+        .photo-decoration p {
+            font-size: 12px;
+            letter-spacing: 2px;
+            font-weight: 700;
+            color: var(--medium-blue);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: var(--dark-blue);
+            color: var(--white);
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        /* BACKGROUND MUSIC BUTTON */
+
+        .music-control {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 9999;
+        }
+
+        .music-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+
+            background: var(--dark-blue);
+            color: var(--white);
+
+            border: 1px solid var(--steel-blue);
+            border-radius: 30px;
+
+            padding: 12px 20px;
+
+            font-family: 'Montserrat', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(38,56,73,0.2);
+            transition: 0.3s ease;
+        }
+
+        .music-button:hover {
+            background: var(--medium-blue);
+            transform: translateY(-3px);
+        }
+
+        .music-button.playing {
+            background: var(--steel-blue);
+            color: var(--white);
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 1000px) {
+
+            .navbar {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .hero {
+                gap: 35px;
+            }
+
+            .photo-frame {
+                height: 470px;
+            }
+        }
+
+        @media (max-width: 700px) {
+
+            .navbar {
+                padding: 22px;
+            }
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            .nav-links a {
+                font-size: 13px;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 55px 25px 85px;
+                text-align: center;
+            }
+
+            .hero-label {
+                font-size: 12px;
+                letter-spacing: 2px;
+            }
+
+            .hero-text h1 {
+                font-size: 47px;
+            }
+
+            .hero-description {
+                font-size: 16px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-image {
+                margin-top: 35px;
+            }
+
+            .photo-frame {
+                max-width: 350px;
+                height: 430px;
+                box-shadow: 10px 10px 0 var(--light-blue);
+            }
+
+            .photo-decoration {
+                left: 5px;
+                bottom: -25px;
+            }
+
+            .music-control {
+                bottom: 15px;
+                right: 15px;
+            }
+
+            .music-button {
+                padding: 10px 15px;
+                font-size: 11px;
+            }
+        }
+
+/* STANDARD LOGO SIZE */
+.navbar .logo {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 30px !important;
+    font-weight: 800 !important;
+    letter-spacing: normal !important;
+    line-height: 1.8 !important;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+    </style>
+
+<link rel="stylesheet" href="home.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                BALQIS<span>.</span>
+            </a>
+
+            <div class="nav-links">
+
+                <a href="index.html" class="active">
+                    Home
+                </a>
+
+                <a href="aboutme.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    About Me
+                </a>
+
+                <a href="experiences.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Experiences
+                </a>
+
+                <a href="achievements.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Achievements
+                </a>
+
+                <a href="portfolio.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Portfolio
+                </a>
+
+                <a href="contact.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Contact
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- HOMEPAGE: INTRODUCTION ONLY -->
+
+    <main>
+
+        <section class="hero">
+
+            <!-- INTRODUCTION -->
+
+            <div class="hero-text">
+
+                <p class="hero-label">
+                    WELCOME TO MY PERSONAL PORTFOLIO
+                </p>
+
+                <h1>
+                    HI, I AM
+                    <br>
+                    <span>BALQIS QAISARA.</span>
+                </h1>
+
+<div class="home-typing" aria-hidden="true">
+
+    <span id="homeTyping">
+        Information Management Student
+    </span>
+
+    <span class="home-cursor">|</span>
+
+</div>
+
+                <p class="hero-description">
+                    An Information Management student
+                    with a passion for creativity,
+                    technology, digital innovation,
+                    and lifelong learning.
+                </p>
+
+                <!-- MAIN BUTTONS -->
+
+               <!-- ANIMATED PERSONAL MOTTO -->
+
+<div class="home-motto">
+
+    <p class="home-motto-label">
+        MY PERSONAL MOTTO
+    </p>
+
+    <div class="home-motto-words">
+        <span>Learn.</span>
+        <span>Create.</span>
+        <span>Inspire.</span>
+    </div>
+
+    <div class="home-motto-line"></div>
+
+</div>
+
+</div>
+
+            <!-- ORIGINAL PHOTO -->
+
+            <div class="hero-image">
+
+<div class="home-floating home-float-one">
+    ✦ Creative Mind
+</div>
+
+<div class="home-floating home-float-two">
+    Student
+</div>
+
+<div class="home-floating home-float-three">
+    Lifelong Learner ✦
+</div>
+
+                <div class="photo-frame">
+
+                    <img src="balqis.png"
+                         alt="Balqis Qaisara">
+
+                </div>
+
+                <div class="photo-decoration">
+                    <p>MY PERSONAL PORTFOLIO</p>
+                </div>
+
+            </div>
+
+        </section>
+
+<!-- ======================================
+     CREATIVE HOMEPAGE CONTENT
+     ====================================== -->
+
+<div class="home-extra">
+
+    <!-- SCROLL DOWN -->
+
+    <a href="#exploreWorld" class="home-scroll">
+
+        SCROLL TO DISCOVER MORE
+
+        <span>⌄</span>
+
+    </a>
+
+
+    <!-- MOVING SKILLS BANNER -->
+
+    <div class="home-marquee">
+
+        <div class="home-track">
+
+            <span>
+                CREATIVITY　✦　
+                INFORMATION MANAGEMENT　✦　
+                DIGITAL DESIGN　✦　
+                TECHNOLOGY　✦　
+                LIFELONG LEARNING　✦　
+            </span>
+
+            <span aria-hidden="true">
+                CREATIVITY　✦　
+                INFORMATION MANAGEMENT　✦　
+                DIGITAL DESIGN　✦　
+                TECHNOLOGY　✦　
+                LIFELONG LEARNING　✦　
+            </span>
+
+        </div>
+
+        <button type="button"
+                class="home-pause"
+                id="homePause"
+                aria-pressed="false">
+
+            Pause Animation
+
+        </button>
+
+    </div>
+
+
+    <!-- ==================================
+         SECTION 02 - EXPLORE MY WORLD
+         ================================== -->
+
+    <section class="home-section home-reveal"
+             id="exploreWorld">
+
+        <p class="home-label">
+            02 / DISCOVER MORE
+        </p>
+
+        <h2 class="home-title">
+            Explore My <span>World.</span>
+        </h2>
+
+        <p class="home-subtitle">
+            Every experience is a new chapter
+            in my journey.
+        </p>
+
+        <div class="home-panels">
+
+
+            <!-- ABOUT ME -->
+
+            <a href="aboutme.html"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="home-panel">
+
+                <div class="home-panel-number">
+                    01
+                </div>
+
+                <svg class="home-panel-icon"
+                     viewBox="0 0 24 24"
+                     aria-hidden="true">
+
+                    <circle cx="12" cy="7" r="4"/>
+
+                    <path d="M4 22v-3a8 8 0 0 1 16 0v3"/>
+
+                </svg>
+
+                <h3>About Me</h3>
+
+                <p>
+                    Discover my personality,
+                    education and interests.
+                </p>
+
+                <span class="home-panel-arrow">
+                    ↗
+                </span>
+
+            </a>
+
+
+            <!-- EXPERIENCES -->
+
+            <a href="experiences.html"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="home-panel">
+
+                <div class="home-panel-number">
+                    02
+                </div>
+
+                <svg class="home-panel-icon"
+                     viewBox="0 0 24 24"
+                     aria-hidden="true">
+
+                    <rect x="3" y="7"
+                          width="18" height="14"
+                          rx="2"/>
+
+                    <path d="M8 7V3h8v4M3 13h18"/>
+
+                </svg>
+
+                <h3>Experiences</h3>
+
+                <p>
+                    Explore my professional
+                    and practical journey.
+                </p>
+
+                <span class="home-panel-arrow">
+                    ↗
+                </span>
+
+            </a>
+
+
+            <!-- ACHIEVEMENTS -->
+
+            <a href="achievements.html"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="home-panel">
+
+                <div class="home-panel-number">
+                    03
+                </div>
+
+                <svg class="home-panel-icon"
+                     viewBox="0 0 24 24"
+                     aria-hidden="true">
+
+                    <circle cx="12" cy="9" r="6"/>
+
+                    <path d="m8 14-3 8 7-3 7 3-3-8"/>
+
+                </svg>
+
+                <h3>Achievements</h3>
+
+                <p>
+                    Discover the milestones
+                    that shaped my growth.
+                </p>
+
+                <span class="home-panel-arrow">
+                    ↗
+                </span>
+
+            </a>
+
+
+            <!-- PORTFOLIO -->
+
+            <a href="portfolio.html"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="home-panel">
+
+                <div class="home-panel-number">
+                    04
+                </div>
+
+                <svg class="home-panel-icon"
+                     viewBox="0 0 24 24"
+                     aria-hidden="true">
+
+                    <rect x="2" y="3"
+                          width="20" height="18"
+                          rx="2"/>
+
+                    <path d="M2 9h20M9 9v12"/>
+
+                </svg>
+
+                <h3>Portfolio</h3>
+
+                <p>
+                    Explore my ideas, designs
+                    and digital projects.
+                </p>
+
+                <span class="home-panel-arrow">
+                    ↗
+                </span>
+
+            </a>
+
+        </div>
+
+        <p class="home-hint">
+            EXPLORE EACH CARD TO DISCOVER MORE
+        </p>
+
+    </section>
+
+
+    <!-- ==================================
+         SECTION 03 - FEATURED PROJECTS
+         ================================== -->
+
+    <div class="home-project-background">
+
+        <section class="home-section home-reveal">
+
+            <p class="home-label">
+                03 / SELECTED WORK
+            </p>
+
+            <h2 class="home-title">
+                Featured <span>Projects.</span>
+            </h2>
+
+            <p class="home-subtitle">
+                Turning ideas into meaningful creations.
+            </p>
+
+            <div class="home-project-grid">
+
+
+                <!-- PROJECT ONE -->
+
+                <article class="home-project">
+
+                    <div class="home-project-image">
+
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true">
+
+                            <rect x="2" y="3"
+                                  width="20" height="14"
+                                  rx="2"/>
+
+                            <path d="M8 21h8M12 17v4"/>
+
+                        </svg>
+
+                    </div>
+
+                    <div class="home-project-info">
+
+                        <small>
+                            01 / DIGITAL DEVELOPMENT
+                        </small>
+
+                        <h3>Website Development</h3>
+
+                        <p>
+                            Exploring creativity
+                            through web design.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT TWO -->
+
+                <article class="home-project">
+
+                    <div class="home-project-image">
+
+                        <svg viewBox="0 0 24 24"
+                             aria-hidden="true">
+
+                            <rect x="3" y="3"
+                                  width="18" height="18"
+                                  rx="2"/>
+
+                            <circle cx="9" cy="9" r="2"/>
+
+                            <path d="m3 18 6-5 4 3 4-6 4 5"/>
+
+                        </svg>
+
+                    </div>
+
+                    <div class="home-project-info">
+
+                        <small>
+                            02 / VISUAL COMMUNICATION
+                        </small>
+
+                        <h3>Creative Projects</h3>
+
+                        <p>
+                            A collection of design
+                            and visual work.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <a href="portfolio.html"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="home-button">
+
+                View All Projects ↗
+
+            </a>
+
+        </section>
+
+    </div>
+
+
+    <!-- ==================================
+         SECTION 04 - PERSONAL PHILOSOPHY
+         ================================== -->
+
+    <section class="home-philosophy home-reveal">
+
+        <p class="home-label">
+            04 / PERSONAL PHILOSOPHY
+        </p>
+
+        <h2>
+            " Wisdom begins in wonder. "
+        </h2>
+
+        <p>
+            Stay curious, keep learning,
+            and embrace every opportunity to grow.
+        </p>
+
+    </section>
+
+
+    <!-- ==================================
+         SECTION 05 - LET'S CONNECT
+         ================================== -->
+
+    <section class="home-section home-reveal">
+
+        <p class="home-label">
+            05 / GET IN TOUCH
+        </p>
+
+        <h2 class="home-title">
+            Let's <span>Connect.</span>
+        </h2>
+
+        <p class="home-subtitle">
+            Every opportunity begins
+            with a conversation.
+        </p>
+
+        <a href="contact.html"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="home-button">
+
+            Contact Me ↗
+
+        </a>
+
+    </section>
+
+</div>
+
+<!-- END CREATIVE HOMEPAGE CONTENT -->
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Balqis Qaisara.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    
+<!-- BACKGROUND MUSIC AUDIO -->
+
+<audio id="backgroundMusic" loop preload="metadata">
+    <source src="background.m4a" type="audio/mp4">
+    Your browser does not support audio.
+</audio>
+
+<!-- MUSIC PLAY / PAUSE BUTTON -->
+
+<div class="music-control">
+
+    <button
+        id="musicButton"
+        class="music-button"
+        type="button"
+        onclick="toggleMusic()"
+        aria-label="Play background music"
+        aria-pressed="false">
+
+        🎵 Play Music
+
+    </button>
+
+</div>
+
+<!-- MUSIC JAVASCRIPT -->
+
+<script>
+
+    const music = document.getElementById("backgroundMusic");
+    const musicButton = document.getElementById("musicButton");
+
+    music.volume = 0.5;
+
+    function updateMusicButton() {
+
+        if (music.paused) {
+
+            musicButton.innerHTML = "🎵 Play Music";
+            musicButton.classList.remove("playing");
+            musicButton.setAttribute("aria-pressed", "false");
+            musicButton.setAttribute(
+                "aria-label",
+                "Play background music"
+            );
+
+        } else {
+
+            musicButton.innerHTML = "⏸ Pause Music";
+            musicButton.classList.add("playing");
+            musicButton.setAttribute("aria-pressed", "true");
+            musicButton.setAttribute(
+                "aria-label",
+                "Pause background music"
+            );
+
+        }
+
+    }
+
+    async function toggleMusic() {
+
+        if (music.paused) {
+
+            try {
+                await music.play();
+            } catch (error) {
+                console.error("Music playback failed:", error);
+                alert(
+                    "Music could not play. Please check the audio file."
+                );
+            }
+
+        } else {
+
+            music.pause();
+
+        }
+
+        updateMusicButton();
+
+    }
+
+    music.addEventListener("play", updateMusicButton);
+    music.addEventListener("pause", updateMusicButton);
+
+    music.addEventListener("error", function() {
+        console.error("Audio file could not be loaded.");
+    });
+
+</script>
+
+<script src="clock.js"></script>
+<script src="sound.js"></script>
+<script src="theme.js"></script>
+<script src="date.js"></script>
+<script src="home.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,671 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Balqis Qaisara">
+<title>Experiences | Balqis Qaisara</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --dark: #263849;
+    --primary: #466780;
+    --accent: #7396AC;
+    --light: #C7D9E5;
+    --background: #F7FAFC;
+    --white: #FFFFFF;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html { scroll-behavior: smooth; }
+body {
+    background: var(--background);
+    color: var(--dark);
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.8;
+}
+h1, h2, h3, .logo {
+    font-family: 'Montserrat', sans-serif;
+}
+a { text-decoration: none; }
+
+/* NAVIGATION */
+header {
+    background: white;
+    border-bottom: 1px solid var(--light);
+}
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 26px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--dark);
+}
+.logo span { color: var(--accent); }
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+.nav-links a {
+    color: var(--dark);
+    font-size: 15px;
+    font-weight: 600;
+}
+.nav-links a:hover,
+.nav-links a.active { color: var(--accent); }
+
+/* PAGE INTRODUCTION */
+.page-hero {
+    padding: 105px 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #F7FAFC, #DFEAF2);
+}
+.eyebrow {
+    color: var(--accent);
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.page-hero h1 {
+    font-size: clamp(43px, 6vw, 72px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+.page-hero h1 span { color: var(--accent); }
+.page-hero p:last-child {
+    color: var(--primary);
+    max-width: 750px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* MAIN CONTENT */
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 85px 30px;
+}
+.section-heading { margin-bottom: 40px; }
+.section-tag {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    font-weight: 700;
+}
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    margin: 8px 0 12px;
+}
+.section-heading p { color: var(--primary); }
+.line {
+    width: 65px;
+    height: 4px;
+    background: var(--accent);
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* EXPERIENCE CARD */
+.experience-card {
+    background: white;
+    border: 1px solid var(--light);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 35px;
+    box-shadow: 0 8px 28px rgba(38,56,73,0.04);
+}
+.card-content { padding: 35px; }
+.role-tag {
+    display: inline-block;
+    background: #E8F0F5;
+    color: var(--primary);
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+.experience-card h3 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+.company {
+    color: var(--primary);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.description {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+.task-list {
+    padding-left: 22px;
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+.task-list li { margin-bottom: 8px; }
+
+/* IMAGE GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.gallery a {
+    display: block;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #E8F0F5;
+    border: 1px solid var(--light);
+}
+.gallery img {
+    width: 100%;
+    height: 225px;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s;
+}
+.gallery a:hover img {
+    transform: scale(1.03);
+}
+.gallery-note {
+    font-size: 12px;
+    color: var(--primary);
+    margin-top: 12px;
+}
+
+/* PROMOTER BRAND BLOCKS */
+.brand-block {
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 1px solid var(--light);
+}
+.brand-block h4 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--dark);
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+.brand-block p {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+/* SKILLS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.skill-card {
+    background: white;
+    border: 1px solid var(--light);
+    border-radius: 14px;
+    padding: 28px;
+}
+.skill-card h3 {
+    color: var(--primary);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.skill-card p {
+    color: var(--primary);
+    font-size: 14px;
+}
+
+/* BOTTOM BUTTONS */
+.bottom-section {
+    text-align: center;
+    background: #E8F0F5;
+    padding: 70px 20px;
+}
+.bottom-section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.bottom-section p {
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.btn {
+    padding: 14px 26px;
+    border: 2px solid var(--dark);
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.btn-primary {
+    background: var(--dark);
+    color: white;
+}
+.btn-outline {
+    background: transparent;
+    color: var(--dark);
+}
+.btn:hover { transform: translateY(-3px); }
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+    .navbar { flex-direction: column; }
+    .nav-links { justify-content: center; }
+    .gallery { grid-template-columns: repeat(2, 1fr); }
+    .skills-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media(max-width: 600px) {
+    .navbar { padding: 20px; }
+    .nav-links { gap: 15px; }
+    .nav-links a { font-size: 13px; }
+    .page-hero { padding: 70px 20px; }
+    .container { padding: 60px 20px; }
+    .card-content { padding: 22px; }
+    .gallery { grid-template-columns: 1fr; }
+    .gallery img { height: auto; max-height: 350px; }
+    .skills-grid { grid-template-columns: 1fr; }
+}
+
+/* STANDARD LOGO SIZE */
+.navbar .logo {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 30px !important;
+    font-weight: 800 !important;
+    letter-spacing: normal !important;
+    line-height: 1.8 !important;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+<header>
+<nav class="navbar">
+    <a href="homepage.html" class="logo">
+        BALQIS<span>.</span>
+    </a>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="aboutme.html">About Me</a>
+        <a href="experiences.html" class="active">Experiences</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+</header>
+
+<main>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <p class="eyebrow">MY PROFESSIONAL JOURNEY</p>
+    <h1>My <span>Experiences.</span></h1>
+    <p>
+        A collection of my industrial training,
+        part-time employment, and practical experiences
+        that have contributed to my personal and
+        professional development.
+    </p>
+</section>
+
+<!-- INDUSTRIAL TRAINING -->
+<section class="container">
+
+    <div class="section-heading">
+        <p class="section-tag">01 / INDUSTRIAL TRAINING</p>
+        <h2>Internship Experience</h2>
+        <p>Applying academic knowledge in a real working environment.</p>
+        <div class="line"></div>
+    </div>
+
+    <article class="experience-card">
+        <div class="card-content">
+
+            <span class="role-tag">27 JULY – 18 SEPTEMBER 2026</span>
+
+            <h3>Information Technology Intern</h3>
+            <p class="company">
+                Hospital Pasir Gudang | Information Technology Unit
+            </p>
+
+            <p class="description">
+                I completed my eight-week industrial training
+                at Hospital Pasir Gudang, where I gained
+                practical experience in information technology
+                support, documentation, inventory management,
+                and digital content production.
+            </p>
+
+            <ul class="task-list">
+                <li>Assisted with daily IT service counter operations and enquiries.</li>
+                <li>Produced corporate and cybersecurity awareness videos.</li>
+                <li>Participated in ICT inventory checking and documentation.</li>
+                <li>Learned about network infrastructure and VLAN configuration.</li>
+                <li>Observed basic computer and printer troubleshooting.</li>
+                <li>Improved communication, teamwork, and workplace professionalism.</li>
+            </ul>
+
+            <div class="gallery">
+                <a href="it1.jpg" target="_blank">
+                    <img src="it1.jpg" alt="IT internship photo 1" loading="lazy">
+                </a>
+                <a href="it2.jpg" target="_blank">
+                    <img src="it2.jpg" alt="IT internship photo 2" loading="lazy">
+                </a>
+                <a href="it3.jpg" target="_blank">
+                    <img src="it3.jpg" alt="IT internship photo 3" loading="lazy">
+                </a>
+            </div>
+
+            <p class="gallery-note">
+                Click any photograph to view the original image.
+            </p>
+
+        </div>
+    </article>
+
+</section>
+
+<!-- PART-TIME EXPERIENCE -->
+<section class="container">
+
+    <div class="section-heading">
+        <p class="section-tag">02 / WORK EXPERIENCE</p>
+        <h2>Part-Time Employment</h2>
+        <p>Experiences across customer service, promotion, logistics, and quality control.</p>
+        <div class="line"></div>
+    </div>
+
+    <!-- FOOD PROMOTER -->
+    <article class="experience-card">
+        <div class="card-content">
+
+            <span class="role-tag">PART-TIME EMPLOYMENT</span>
+            <h3>Food Promoter</h3>
+            <p class="company">Various Food & Beverage Brands</p>
+
+            <p class="description">
+                As a food promoter, I was responsible for
+                introducing products to customers, explaining
+                product information, supporting promotional
+                activities, and communicating with shoppers.
+                This experience helped strengthen my confidence
+                and customer service skills.
+            </p>
+
+            <div class="brand-block">
+                <h4>Lee Shun Hing Soy Sauce</h4>
+                <div class="gallery">
+                    <a href="lsh1.jpg" target="_blank">
+                        <img src="lsh1.jpg" alt="Lee Shun Hing promotion 1" loading="lazy">
+                    </a>
+                    <a href="lsh2.jpg" target="_blank">
+                        <img src="lsh2.jpg" alt="Lee Shun Hing promotion 2" loading="lazy">
+                    </a>
+                </div>
+            </div>
+
+            <div class="brand-block">
+                <h4>KitKat</h4>
+                <div class="gallery">
+                    <a href="kitkat1.jpg" target="_blank">
+                        <img src="kitkat1.jpg" alt="KitKat promotion 1" loading="lazy">
+                    </a>
+                    <a href="kitkat2.jpg" target="_blank">
+                        <img src="kitkat2.jpg" alt="KitKat promotion 2" loading="lazy">
+                    </a>
+                </div>
+            </div>
+
+            <div class="brand-block">
+                <h4>NZ Frozen Food</h4>
+                <div class="gallery">
+                    <a href="nzfood1.jpg" target="_blank">
+                        <img src="nzfood1.jpg" alt="NZ Frozen Food promotion 1" loading="lazy">
+                    </a>
+                    <a href="nzfood2.jpg" target="_blank">
+                        <img src="nzfood2.jpg" alt="NZ Frozen Food promotion 2" loading="lazy">
+                    </a>
+                </div>
+            </div>
+
+            <div class="brand-block">
+                <h4>Kimball Spaghetti & Tomato Sauce</h4>
+                <p>
+                    Participated in promotional activities
+                    involving Kimball food products,
+                    gaining additional experience in
+                    customer engagement and product promotion.
+                </p>
+            </div>
+
+        </div>
+    </article>
+
+    <!-- WAREHOUSE -->
+    <article class="experience-card">
+        <div class="card-content">
+
+            <span class="role-tag">LOGISTICS EXPERIENCE</span>
+            <h3>Warehouse Sorter</h3>
+            <p class="company">Warehouse Operations</p>
+
+            <p class="description">
+                I gained experience in warehouse operations
+                through parcel sorting and handling tasks.
+                This role required attention to detail,
+                teamwork, and the ability to work efficiently
+                in a fast-paced environment.
+            </p>
+
+            <ul class="task-list">
+                <li>Assisted with sorting parcels according to assigned categories.</li>
+                <li>Supported daily warehouse operations.</li>
+                <li>Practised accuracy, teamwork, and time management.</li>
+            </ul>
+
+            <div class="gallery">
+                <a href="ws1.jpg" target="_blank">
+                    <img src="ws1.jpg" alt="Warehouse work photo 1" loading="lazy">
+                </a>
+            </div>
+
+        </div>
+    </article>
+
+    <!-- QC INSPECTOR -->
+    <article class="experience-card">
+        <div class="card-content">
+
+            <span class="role-tag">JULY – AUGUST 2024</span>
+            <h3>Quality Control Inspector</h3>
+            <p class="company">MCE Holdings</p>
+
+            <p class="description">
+                I worked as a Quality Control Inspector,
+                where I gained exposure to product inspection
+                and quality checking procedures.
+                This experience helped me develop
+                accuracy, responsibility, and attention
+                to detail when completing assigned tasks.
+            </p>
+
+            <ul class="task-list">
+                <li>Assisted with product quality inspection.</li>
+                <li>Checked products according to assigned requirements.</li>
+                <li>Developed attention to detail and workplace discipline.</li>
+            </ul>
+
+            <div class="gallery">
+                <a href="mce1.jpg" target="_blank">
+                    <img src="mce1.jpg" alt="Quality control photo 1" loading="lazy">
+                </a>
+                <a href="mce2.jpg" target="_blank">
+                    <img src="mce2.jpg" alt="Quality control photo 2" loading="lazy">
+                </a>
+            </div>
+
+        </div>
+    </article>
+
+    <!-- CASHIER -->
+    <article class="experience-card">
+        <div class="card-content">
+
+            <span class="role-tag">MAY – JUNE 2024</span>
+            <h3>Cashier</h3>
+            <p class="company">Shell Petrol Station</p>
+
+            <p class="description">
+                Working as a cashier provided me with
+                valuable experience in customer service,
+                payment handling, and daily retail operations.
+                It also helped me improve my communication
+                skills, accuracy, and ability to work
+                responsibly in a customer-facing environment.
+            </p>
+
+            <ul class="task-list">
+                <li>Assisted customers with purchases and payments.</li>
+                <li>Supported daily cashier and retail operations.</li>
+                <li>Developed communication and customer service skills.</li>
+            </ul>
+
+        </div>
+    </article>
+
+</section>
+
+<!-- SKILLS -->
+<section class="container">
+
+    <div class="section-heading">
+        <p class="section-tag">03 / PROFESSIONAL DEVELOPMENT</p>
+        <h2>What I Have Learned</h2>
+        <p>Important skills developed through my working experiences.</p>
+        <div class="line"></div>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Communication</h3>
+            <p>
+                Improved my ability to communicate
+                professionally with customers,
+                colleagues, and visitors.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Teamwork</h3>
+            <p>
+                Learned how to collaborate
+                with colleagues to complete
+                daily responsibilities.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Time Management</h3>
+            <p>
+                Developed the ability to
+                organise tasks and complete
+                work within assigned periods.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Attention to Detail</h3>
+            <p>
+                Strengthened my accuracy
+                through quality inspection,
+                documentation, and inventory tasks.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Technical Knowledge</h3>
+            <p>
+                Gained practical exposure
+                to ICT support, computer systems,
+                and network management.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Adaptability</h3>
+            <p>
+                Learned to adjust to different
+                working environments and
+                responsibilities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NEXT PAGE -->
+<section class="bottom-section">
+    <h2>Explore More About Me</h2>
+    <p>Discover my academic achievements and completed courses.</p>
+
+    <div class="buttons">
+        <a href="homepage.html" class="btn btn-outline">
+            Back to Home
+        </a>
+        <a href="achievements.html" class="btn btn-primary">
+            View Achievements
+        </a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Balqis Qaisara. All Rights Reserved.</p>
+</footer>
+
+<script src="clock.js"></script>
+<script src="sound.js"></script>
+<script src="theme.js"></script>
+<script src="date.js"></script>
+
+</body>
+</html>

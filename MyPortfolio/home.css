@@ -1,0 +1,684 @@
+/* ==========================================
+   HOMEPAGE CREATIVE DESIGN
+   ========================================== */
+
+.home-extra {
+    --home-bg: #F7FAFC;
+    --home-card: #FFFFFF;
+    --home-soft: #DFEAF2;
+    --home-text: #263849;
+    --home-muted: #466780;
+    --home-border: #C7D9E5;
+
+    background: var(--home-bg);
+    color: var(--home-text);
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* DARK MODE */
+
+body.dark-mode .home-extra {
+    --home-bg: #182630;
+    --home-card: #263849;
+    --home-soft: #354E63;
+    --home-text: #E1ECF3;
+    --home-muted: #B5CAD9;
+    --home-border: #466780;
+}
+
+/* ==========================================
+   TYPING ANIMATION
+   ========================================== */
+
+.home-typing {
+    font-size: 20px;
+    font-weight: 700;
+    color: #466780;
+    min-height: 36px;
+    margin: 15px 0;
+}
+
+body.dark-mode .home-typing {
+    color: #B5CAD9;
+}
+
+.home-cursor {
+    animation: homeBlink 0.8s infinite;
+}
+
+@keyframes homeBlink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* ==========================================
+   FLOATING PROFILE BADGES
+   ========================================== */
+
+.hero-image {
+    position: relative;
+}
+
+.home-floating {
+    position: absolute;
+    background: #FFFFFF;
+    color: #263849;
+    border: 1px solid #C7D9E5;
+    border-radius: 10px;
+    padding: 12px 18px;
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    animation: homeFloat 4s ease-in-out infinite;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.home-float-one {
+    top: 15%;
+    left: 0;
+}
+
+.home-float-two {
+    top: 55%;
+    right: 0;
+    animation-delay: 1s;
+}
+
+.home-float-three {
+    bottom: 10%;
+    left: 5%;
+    animation-delay: 2s;
+}
+
+body.dark-mode .home-floating {
+    background: #354E63;
+    color: #E1ECF3;
+    border-color: #466780;
+}
+
+@keyframes homeFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* ==========================================
+   SCROLL DOWN
+   ========================================== */
+
+.home-scroll {
+    display: block;
+    text-align: center;
+    padding: 20px;
+    color: var(--home-muted);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.home-scroll span {
+    display: block;
+    font-size: 30px;
+    animation: homeFloat 2s infinite;
+}
+
+/* ==========================================
+   MOVING SKILLS BANNER
+   ========================================== */
+
+.home-marquee {
+    overflow: hidden;
+    background: #263849;
+    color: #FFFFFF;
+    padding: 22px 0;
+}
+
+.home-track {
+    display: flex;
+    width: max-content;
+    animation: homeMarquee 30s linear infinite;
+}
+
+.home-track span {
+    white-space: nowrap;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.home-marquee:hover .home-track,
+.home-marquee:focus-within .home-track,
+.home-marquee.home-paused .home-track {
+    animation-play-state: paused;
+}
+
+.home-pause {
+    display: block;
+    margin: 12px auto 0;
+    padding: 5px 12px;
+    background: transparent;
+    color: white;
+    border: 1px solid #7396AC;
+    border-radius: 5px;
+    cursor: pointer;
+    font: inherit;
+    font-size: 11px;
+}
+
+@keyframes homeMarquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* ==========================================
+   GENERAL SECTION DESIGN
+   ========================================== */
+
+.home-section {
+    max-width: 1250px;
+    margin: auto;
+    padding: 85px 35px;
+    text-align: center;
+    scroll-margin-top: 100px;
+}
+
+.home-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--home-muted);
+    margin-bottom: 12px;
+}
+
+.home-title {
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 800;
+    color: var(--home-text);
+    margin-bottom: 12px;
+}
+
+.home-title span {
+    color: #7396AC;
+}
+
+.home-subtitle {
+    font-size: 15px;
+    color: var(--home-muted);
+    margin-bottom: 35px;
+}
+
+/* ==========================================
+   EXPANDING INTERACTIVE CARDS
+   ========================================== */
+
+.home-panels {
+    display: flex;
+    gap: 15px;
+    text-align: left;
+}
+
+.home-panel {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    min-height: 330px;
+    padding: 25px 20px 65px;
+    background: var(--home-soft);
+    color: var(--home-text);
+    border: 1px solid var(--home-border);
+    border-radius: 15px;
+    text-decoration: none;
+    overflow: hidden;
+
+    transition:
+        flex 0.5s ease,
+        background 0.4s ease,
+        color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.home-panel:nth-child(even) {
+    background: var(--home-card);
+}
+
+.home-panel-number {
+    font-size: 48px;
+    font-weight: 800;
+    color: #7396AC;
+}
+
+.home-panel-icon {
+    display: block;
+    width: 35px;
+    height: 35px;
+    margin-top: 25px;
+    color: #7396AC;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+}
+
+.home-panel h3 {
+    font-size: clamp(15px, 1.6vw, 23px);
+    font-weight: 800;
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+.home-panel p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--home-muted);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.home-panel-arrow {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    font-size: 27px;
+    transition: transform 0.3s ease;
+}
+
+/* HOVER ANIMATION */
+
+.home-panel:hover,
+.home-panel:focus-visible {
+    flex: 2.3;
+    background: #263849;
+    color: #FFFFFF;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.home-panel:hover p,
+.home-panel:focus-visible p {
+    opacity: 1;
+    color: #DFEAF2;
+}
+
+.home-panel:hover .home-panel-arrow,
+.home-panel:focus-visible .home-panel-arrow {
+    transform: translate(4px,-4px) scale(1.2);
+}
+
+/* DARK MODE CARD HOVER */
+
+body.dark-mode .home-panel:hover,
+body.dark-mode .home-panel:focus-visible {
+    background: #466780;
+}
+
+.home-hint {
+    margin-top: 25px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--home-muted);
+}
+
+/* ==========================================
+   FEATURED PROJECTS
+   ========================================== */
+
+.home-project-background {
+    background: var(--home-soft);
+}
+
+.home-project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    text-align: left;
+}
+
+.home-project {
+    background: var(--home-card);
+    border: 1px solid var(--home-border);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.home-project:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.home-project-image {
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        135deg,
+        #C7D9E5,
+        #7396AC
+    );
+    color: #263849;
+    font-size: 65px;
+}
+
+.home-project-image svg {
+    width: 85px;
+    height: 85px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.2;
+}
+
+.home-project-info {
+    padding: 25px;
+}
+
+.home-project-info small {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--home-muted);
+}
+
+.home-project-info h3 {
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.home-project-info p {
+    font-size: 14px;
+    color: var(--home-muted);
+}
+
+/* ==========================================
+   PERSONAL PHILOSOPHY
+   ========================================== */
+
+.home-philosophy {
+    background: #263849;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 85px 30px;
+}
+
+.home-philosophy .home-label {
+    color: #C7D9E5;
+}
+
+.home-quote-mark {
+    font-family: Georgia, serif;
+    font-size: 100px;
+    color: #7396AC;
+    line-height: 1;
+}
+
+.home-philosophy h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: normal;
+    font-size: clamp(28px, 4vw, 45px);
+    margin-bottom: 20px;
+}
+
+.home-philosophy p {
+    color: #C7D9E5;
+    font-size: 15px;
+}
+
+body.dark-mode .home-philosophy {
+    background: #101B24;
+}
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+.home-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #263849;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.home-button:hover {
+    background: #466780;
+    transform: translateY(-4px);
+}
+
+body.dark-mode .home-button {
+    background: #466780;
+}
+
+.home-extra a:focus-visible,
+.home-pause:focus-visible {
+    outline: 3px solid #7396AC;
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   SCROLL REVEAL ANIMATION
+   ========================================== */
+
+.home-reveal.home-waiting {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.home-reveal.home-waiting.home-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 900px) {
+
+    .home-panels {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-panel {
+        min-height: 280px;
+    }
+
+    .home-panel p {
+        opacity: 1;
+    }
+
+    .home-panel:hover {
+        transform: translateY(-5px);
+    }
+}
+
+@media (hover: none) {
+    .home-panel p {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .home-section {
+        padding: 55px 20px;
+    }
+
+    .home-panels,
+    .home-project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-floating {
+        display: none;
+    }
+
+    .home-panel {
+        min-height: 250px;
+    }
+
+    .home-typing {
+        font-size: 16px;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-extra *,
+    .home-floating,
+    .home-cursor {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .home-reveal.home-waiting {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ==========================================
+   ANIMATED PERSONAL MOTTO
+   ========================================== */
+
+.home-motto {
+    margin-top: 30px;
+    padding: 5px 0 5px 20px;
+    border-left: 4px solid #7396AC;
+}
+
+.home-motto-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #466780;
+    margin-bottom: 12px;
+}
+
+.home-motto-words {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.home-motto-words span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(24px, 2.5vw, 36px);
+    font-weight: 800;
+    color: #263849;
+
+    animation: mottoWave 4s ease-in-out infinite;
+}
+
+.home-motto-words span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.home-motto-words span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+/* ANIMATED UNDERLINE */
+
+.home-motto-line {
+    width: 65px;
+    height: 3px;
+    background: #7396AC;
+    margin-top: 15px;
+    border-radius: 5px;
+
+    animation: mottoLine 4s ease-in-out infinite;
+}
+
+/* WORD ANIMATION */
+
+@keyframes mottoWave {
+
+    0%, 50%, 100% {
+        transform: translateY(0);
+    }
+
+    25% {
+        transform: translateY(-6px);
+        color: #7396AC;
+    }
+
+}
+
+/* LINE ANIMATION */
+
+@keyframes mottoLine {
+
+    0%, 100% {
+        width: 65px;
+    }
+
+    50% {
+        width: 110px;
+    }
+
+}
+
+/* ==========================================
+   DARK MODE
+   ========================================== */
+
+body.dark-mode .home-motto-label {
+    color: #B5CAD9;
+}
+
+body.dark-mode .home-motto-words span {
+    color: #E1ECF3;
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+   ========================================== */
+
+@media (max-width: 600px) {
+
+    .home-motto {
+        margin-top: 25px;
+        padding-left: 15px;
+    }
+
+    .home-motto-words {
+        gap: 10px;
+    }
+
+    .home-motto-words span {
+        font-size: 25px;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-motto-words span,
+    .home-motto-line {
+        animation: none;
+    }
+
+}

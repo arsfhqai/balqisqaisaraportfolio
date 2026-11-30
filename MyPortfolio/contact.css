@@ -1,0 +1,1176 @@
+/* ==========================================
+   INTERACTIVE CONTACT PAGE
+   ========================================== */
+
+.contact-upgrade {
+    --ct-bg: #F7FAFC;
+    --ct-card: #FFFFFF;
+    --ct-soft: #E7EFF4;
+    --ct-text: #263849;
+    --ct-muted: #466780;
+    --ct-border: #C7D9E5;
+
+    background: var(--ct-bg);
+    color: var(--ct-text);
+}
+
+/* DARK MODE */
+
+body.dark-mode .contact-upgrade {
+    --ct-bg: #182630;
+    --ct-card: #263849;
+    --ct-soft: #30475A;
+    --ct-text: #E1ECF3;
+    --ct-muted: #B5CAD9;
+    --ct-border: #466780;
+}
+
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+
+.contact-upgrade .page-hero {
+    background: var(--ct-soft);
+    color: var(--ct-text);
+}
+
+.contact-upgrade .page-hero h1 {
+    color: var(--ct-text);
+    animation: contactFadeUp 1s ease both;
+}
+
+.contact-upgrade .page-hero h1 span {
+    color: #7396AC;
+}
+
+.contact-upgrade .eyebrow,
+.contact-upgrade .hero-description {
+    color: var(--ct-muted);
+}
+
+.contact-hero-icon {
+    width: 80px;
+    height: 80px;
+    margin: 25px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--ct-card);
+    border: 1px solid var(--ct-border);
+    border-radius: 20px;
+    font-size: 32px;
+    color: #7396AC;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    animation: contactFloat 3s ease-in-out infinite;
+}
+
+@keyframes contactFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+@keyframes contactFadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* AVAILABILITY STATUS */
+
+.contact-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+    font-size: 13px;
+    color: var(--ct-muted);
+}
+
+.contact-status-dot {
+    width: 9px;
+    height: 9px;
+    background: #42956B;
+    border-radius: 50%;
+    animation: contactPulse 2s infinite;
+}
+
+@keyframes contactPulse {
+
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(66,149,107,0.3);
+    }
+
+    50% {
+        box-shadow: 0 0 0 7px rgba(66,149,107,0);
+    }
+
+}
+
+/* ==========================================
+   INTERACTIVE CONTACT CARDS
+   ========================================== */
+
+.contact-upgrade .section-heading h2 {
+    color: var(--ct-text);
+}
+
+.contact-upgrade .section-heading p {
+    color: var(--ct-muted);
+}
+
+.contact-upgrade .contact-card {
+    background: var(--ct-card);
+    border: 1px solid var(--ct-border);
+    color: var(--ct-text);
+
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.contact-upgrade .contact-card h3 {
+    color: var(--ct-text);
+}
+
+.contact-upgrade .contact-card p {
+    color: var(--ct-muted);
+}
+
+.contact-upgrade .contact-card .contact-link {
+    color: var(--ct-text);
+    overflow-wrap: anywhere;
+}
+
+.contact-upgrade .contact-icon {
+    transition: transform 0.4s ease;
+}
+
+/* HOVER EFFECT */
+
+.contact-upgrade .contact-card:hover,
+.contact-upgrade .contact-card:focus-within {
+    transform: translateY(-10px) scale(1.02);
+    background: #263849;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+}
+
+.contact-upgrade .contact-card:hover h3,
+.contact-upgrade .contact-card:hover .contact-link,
+.contact-upgrade .contact-card:focus-within h3,
+.contact-upgrade .contact-card:focus-within .contact-link {
+    color: #FFFFFF;
+}
+
+.contact-upgrade .contact-card:hover p,
+.contact-upgrade .contact-card:focus-within p {
+    color: #C7D9E5;
+}
+
+.contact-upgrade .contact-card:hover .contact-icon {
+    transform: scale(1.2) rotate(-8deg);
+    color: #C7D9E5;
+}
+
+body.dark-mode .contact-upgrade .contact-card:hover,
+body.dark-mode .contact-upgrade .contact-card:focus-within {
+    background: #466780;
+}
+
+/* COPY BUTTON */
+
+.contact-copy {
+    display: block;
+    margin: 20px auto 0;
+    padding: 10px 20px;
+    border: 1px solid #7396AC;
+    background: transparent;
+    color: var(--ct-text);
+    border-radius: 6px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-copy i {
+    margin-right: 7px;
+}
+
+.contact-upgrade .contact-card:hover .contact-copy,
+.contact-upgrade .contact-card:focus-within .contact-copy {
+    color: #FFFFFF;
+}
+
+.contact-copy:hover {
+    background: #7396AC;
+    color: #FFFFFF;
+}
+
+.contact-copy.copied {
+    background: #367D59;
+    color: #FFFFFF;
+    border-color: #367D59;
+}
+
+/* ==========================================
+   CONTACT FORM SECTION
+   ========================================== */
+
+.contact-form-section {
+    background: var(--ct-soft);
+    padding: 80px 25px;
+}
+
+.contact-form-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.contact-form-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.contact-form-heading .section-tag {
+    color: var(--ct-muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.contact-form-heading h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(28px, 4vw, 40px);
+    color: var(--ct-text);
+    margin: 15px 0;
+}
+
+.contact-form-heading h2 span {
+    color: #7396AC;
+}
+
+.contact-form-heading p {
+    color: var(--ct-muted);
+    line-height: 1.8;
+}
+
+/* FORM BOX */
+
+.contact-form {
+    background: var(--ct-card);
+    border: 1px solid var(--ct-border);
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.contact-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.contact-field {
+    margin-bottom: 23px;
+    min-width: 0;
+}
+
+.contact-field label {
+    display: block;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ct-text);
+}
+
+.contact-required {
+    color: #7396AC;
+}
+
+/* INPUT FIELDS */
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--ct-border);
+    border-radius: 8px;
+    background: var(--ct-bg);
+    color: var(--ct-text);
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    outline: none;
+
+    transition:
+        border-color 0.3s,
+        box-shadow 0.3s;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+    color: var(--ct-muted);
+    opacity: 0.8;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+    border-color: #7396AC;
+    box-shadow: 0 0 0 4px rgba(115,150,172,0.18);
+}
+
+.contact-field textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.contact-field select {
+    cursor: pointer;
+}
+
+/* OTHERS SUBJECT */
+
+.contact-field[hidden] {
+    display: none !important;
+}
+
+.contact-other-field:not([hidden]) {
+    animation: contactFadeUp 0.4s ease;
+}
+
+/* CHARACTER COUNTER */
+
+.contact-counter {
+    text-align: right;
+    margin-top: 7px;
+    font-size: 12px;
+    color: var(--ct-muted);
+}
+
+/* ==========================================
+   FORM BUTTONS
+   ========================================== */
+
+.contact-form-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.contact-send,
+.contact-reset {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 16px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-send {
+    flex: 1;
+    border: 1px solid #263849;
+    background: #263849;
+    color: #FFFFFF;
+}
+
+.contact-send i {
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+}
+
+.contact-send:hover {
+    background: #466780;
+    transform: translateY(-3px);
+}
+
+.contact-send:hover i {
+    transform: translate(5px,-5px) rotate(-10deg);
+}
+
+.contact-reset {
+    background: transparent;
+    border: 1px solid #7396AC;
+    color: var(--ct-text);
+}
+
+.contact-reset:hover {
+    background: var(--ct-soft);
+    transform: translateY(-3px);
+}
+
+body.dark-mode .contact-send {
+    background: #466780;
+    border-color: #7396AC;
+}
+
+/* FORM NOTES */
+
+.contact-form-note {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    line-height: 1.7;
+    color: var(--ct-muted);
+}
+
+.contact-form-feedback {
+    margin-top: 15px;
+    padding: 12px;
+    background: var(--ct-soft);
+    color: var(--ct-text);
+    border: 1px solid var(--ct-border);
+    border-radius: 7px;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.contact-form-feedback[hidden] {
+    display: none;
+}
+
+/* ==========================================
+   THANK YOU SECTION
+   ========================================== */
+
+.contact-thanks-wrapper {
+    max-width: 1000px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.contact-upgrade .contact-message {
+    margin-top: 0;
+    background: #263849;
+    color: #FFFFFF;
+}
+
+.contact-upgrade .contact-message h2 {
+    color: #FFFFFF;
+}
+
+.contact-upgrade .contact-message p {
+    color: #C7D9E5;
+}
+
+.contact-heart {
+    font-size: 45px;
+    color: #C7D9E5;
+    margin-bottom: 20px;
+    animation: contactFloat 3s ease-in-out infinite;
+}
+
+body.dark-mode .contact-upgrade .contact-message {
+    background: #101B24;
+}
+
+/* BOTTOM NAVIGATION */
+
+.contact-upgrade .bottom-section {
+    background: var(--ct-soft);
+    color: var(--ct-text);
+}
+
+.contact-upgrade .bottom-section h2 {
+    color: var(--ct-text);
+}
+
+.contact-upgrade .bottom-section p {
+    color: var(--ct-muted);
+}
+
+body.dark-mode .contact-upgrade .bottom-section .btn-outline {
+    color: #E1ECF3;
+    border-color: #7396AC;
+}
+
+/* ==========================================
+   SCROLL REVEAL ANIMATION
+   ========================================== */
+
+.contact-reveal.contact-waiting {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.contact-reveal.contact-waiting.contact-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.contact-upgrade button:focus-visible,
+.contact-upgrade a:focus-visible {
+    outline: 3px solid #7396AC;
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+   ========================================== */
+
+@media (max-width: 700px) {
+
+    .contact-form-section {
+        padding: 55px 20px;
+    }
+
+    .contact-form {
+        padding: 25px 20px;
+    }
+
+    .contact-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-form-buttons {
+        flex-direction: column;
+    }
+
+    .contact-status {
+        font-size: 11px;
+    }
+
+    .contact-upgrade .contact-card:hover {
+        transform: translateY(-5px);
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .contact-upgrade *,
+    .contact-upgrade *::before,
+    .contact-upgrade *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .contact-reveal.contact-waiting {
+        opacity: 1;
+        transform: none;
+    }
+
+}
+
+/* ==========================================
+   EXPANDING INTERACTIVE CONTACT CARDS
+   ========================================== */
+
+.contact-upgrade .expanding-contact-grid {
+    display: flex;
+    align-items: stretch;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* ==========================================
+   MAIN CARD DESIGN
+   ========================================== */
+
+.contact-upgrade .expanding-card {
+    position: relative;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 480px;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 35px;
+    overflow: hidden;
+
+    text-align: left;
+    border-radius: 24px;
+    border: 1px solid transparent;
+
+    color: #FFFFFF;
+
+    transition:
+        flex-grow 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+        background 0.4s ease,
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* EMAIL CARD BACKGROUND */
+
+.contact-upgrade .email-card {
+    background: linear-gradient(
+        145deg,
+        #466780,
+        #354F64
+    );
+}
+
+/* PHONE CARD BACKGROUND */
+
+.contact-upgrade .phone-card {
+    background: linear-gradient(
+        145deg,
+        #263849,
+        #1B2D3D
+    );
+}
+
+/* DECORATIVE BACKGROUND CIRCLE */
+
+.expanding-card::before {
+    content: "";
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    top: -150px;
+    right: -150px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.expanding-card::after {
+    content: "";
+    position: absolute;
+
+    width: 230px;
+    height: 230px;
+
+    top: -115px;
+    right: -115px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+/* ==========================================
+   EXPANDING HOVER EFFECT
+   ========================================== */
+
+.contact-upgrade .expanding-card:hover,
+.contact-upgrade .expanding-card:focus-within {
+
+    flex-grow: 1.6;
+
+    background: #192D3D;
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 20px 40px
+                rgba(38,56,73,0.25);
+}
+
+/* ==========================================
+   CARD LABEL
+   ========================================== */
+
+.expanding-card-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    color: #C7D9E5;
+}
+
+/* ==========================================
+   ANIMATED ICON AREA
+   ========================================== */
+
+.contact-art {
+    position: relative;
+
+    height: 190px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 20px 0;
+}
+
+.contact-art svg {
+    position: relative;
+
+    width: 125px;
+    height: 125px;
+
+    overflow: visible;
+
+    z-index: 2;
+
+    filter: drop-shadow(
+        0 10px 10px rgba(0,0,0,0.15)
+    );
+}
+
+/* ==========================================
+   EMAIL ICON ANIMATION
+   ========================================== */
+
+.animated-email {
+    animation: emailFloating
+               3s ease-in-out infinite;
+}
+
+@keyframes emailFloating {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+/* LETTER MOVEMENT */
+
+.email-letter {
+    transition: transform 0.5s ease;
+}
+
+.email-card:hover .email-letter,
+.email-card:focus-within .email-letter {
+    transform: translateY(-18px);
+}
+
+/* ROTATING EMAIL ORBIT */
+
+.email-orbit {
+    position: absolute;
+
+    width: 155px;
+    height: 155px;
+
+    border: 1px dashed
+            rgba(199,217,229,0.6);
+
+    border-radius: 50%;
+
+    animation: emailOrbit
+               18s linear infinite;
+}
+
+@keyframes emailOrbit {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+/* FLOATING SPARKLE */
+
+.email-spark {
+    position: absolute;
+
+    top: 15px;
+    right: 18%;
+
+    color: #C7D9E5;
+    font-size: 32px;
+
+    animation: emailSparkle
+               2.5s ease-in-out infinite;
+}
+
+@keyframes emailSparkle {
+
+    0%, 100% {
+        transform: translateY(0) scale(1);
+        opacity: 0.7;
+    }
+
+    50% {
+        transform: translateY(-8px) scale(1.2);
+        opacity: 1;
+    }
+
+}
+
+/* ==========================================
+   PHONE ICON ANIMATION
+   ========================================== */
+
+.animated-phone {
+    transform-origin: center;
+
+    animation: emailFloating
+               3s ease-in-out infinite;
+}
+
+/* RINGING PHONE ON HOVER */
+
+.phone-card:hover .animated-phone,
+.phone-card:focus-within .animated-phone {
+
+    animation: phoneRinging
+               0.65s ease-in-out infinite;
+}
+
+@keyframes phoneRinging {
+
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(-12deg);
+    }
+
+    75% {
+        transform: rotate(12deg);
+    }
+
+}
+
+/* PHONE RIPPLE EFFECT */
+
+.phone-wave {
+    position: absolute;
+
+    width: 115px;
+    height: 115px;
+
+    border: 1px solid
+            rgba(199,217,229,0.7);
+
+    border-radius: 50%;
+
+    animation: phoneRipple
+               3s ease-out infinite;
+}
+
+.second-wave {
+    animation-delay: 1.5s;
+}
+
+@keyframes phoneRipple {
+
+    0% {
+        transform: scale(0.8);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(1.7);
+        opacity: 0;
+    }
+
+}
+
+/* ANIMATED PHONE SIGNAL */
+
+.phone-signal {
+    animation: phoneSignal
+               2s ease-in-out infinite;
+}
+
+@keyframes phoneSignal {
+
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+
+}
+
+/* ==========================================
+   CARD TEXT
+   ========================================== */
+
+.contact-upgrade .expanding-card h3 {
+
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: clamp(26px, 3vw, 40px);
+    font-weight: 800;
+
+    color: #FFFFFF;
+
+    margin: 10px 0 15px;
+}
+
+.contact-upgrade .expanding-card p {
+
+    flex: 1;
+
+    font-family: 'Open Sans', sans-serif;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    color: #C7D9E5;
+
+    margin-bottom: 20px;
+}
+
+/* EMAIL AND PHONE DETAILS */
+
+.contact-upgrade .expanding-card .contact-link {
+
+    display: block;
+
+    color: #FFFFFF;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    overflow-wrap: anywhere;
+
+    border-bottom: none;
+
+    margin: 10px 0 15px;
+}
+
+.contact-upgrade .expanding-card .contact-link:hover {
+    color: #C7D9E5;
+}
+
+/* ==========================================
+   COPY BUTTON
+   ========================================== */
+
+.contact-upgrade .expanding-card .contact-copy {
+
+    width: 100%;
+
+    margin: 0;
+
+    padding: 12px 20px;
+
+    background: rgba(255,255,255,0.07);
+
+    color: #FFFFFF;
+
+    border: 1px solid
+            rgba(199,217,229,0.5);
+
+    border-radius: 8px;
+
+    transition: all 0.3s ease;
+}
+
+.contact-upgrade .expanding-card .contact-copy:hover {
+
+    background: #C7D9E5;
+
+    color: #263849;
+}
+
+.contact-upgrade .expanding-card .contact-copy.copied {
+
+    background: #367D59;
+
+    border-color: #367D59;
+
+    color: #FFFFFF;
+}
+
+/* ==========================================
+   BOTTOM ACTION LINK
+   ========================================== */
+
+.expanding-card-action {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    margin-top: 25px;
+    padding-top: 20px;
+
+    border-top: 1px solid
+                rgba(255,255,255,0.2);
+
+    color: #FFFFFF;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+/* ANIMATED ARROW */
+
+.contact-arrow {
+
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #C7D9E5;
+    color: #263849;
+
+    border-radius: 50%;
+
+    font-size: 23px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.expanding-card:hover .contact-arrow {
+
+    transform: rotate(15deg);
+}
+
+.expanding-card-action:hover .contact-arrow {
+
+    background: #FFFFFF;
+
+    transform: translate(4px, -4px);
+}
+
+/* ==========================================
+   DARK MODE
+   ========================================== */
+
+body.dark-mode .contact-upgrade .email-card {
+
+    background: linear-gradient(
+        145deg,
+        #304B60,
+        #263849
+    );
+
+    border-color: #466780;
+}
+
+body.dark-mode .contact-upgrade .phone-card {
+
+    background: linear-gradient(
+        145deg,
+        #1D3040,
+        #101B24
+    );
+
+    border-color: #466780;
+}
+
+body.dark-mode .contact-upgrade .expanding-card:hover,
+body.dark-mode .contact-upgrade .expanding-card:focus-within {
+
+    background: #101B24;
+
+    border-color: #7396AC;
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+   ========================================== */
+
+@media (max-width: 700px) {
+
+    .contact-upgrade .expanding-contact-grid {
+
+        flex-direction: column;
+
+        gap: 25px;
+    }
+
+    .contact-upgrade .expanding-card {
+
+        flex: auto;
+
+        min-height: auto;
+
+        padding: 25px;
+    }
+
+    .contact-upgrade .expanding-card:hover,
+    .contact-upgrade .expanding-card:focus-within {
+
+        flex: auto;
+
+        transform: translateY(-5px);
+    }
+
+    .contact-art {
+
+        height: 170px;
+    }
+
+    .contact-art svg {
+
+        width: 110px;
+        height: 110px;
+    }
+
+    .email-orbit {
+
+        width: 135px;
+        height: 135px;
+    }
+
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .expanding-card,
+    .expanding-card * {
+
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+}
+
+/* SPACE BETWEEN CONTACT CARDS AND FORM */
+
+.contact-upgrade .expanding-contact-grid {
+    margin-bottom: 70px;
+}
